@@ -30,5 +30,5 @@ We hope this app will be a first step towards a smarter and fairer educational f
 - Maryam
 
 ## Links
-- YouTube Video: https://youtu.be/N8pnxNElZMI?si=3sgVpi33tn-9T6rq
+- YouTube Video: https://youtu.be/3OI3QL3Cb_8?si=CsbYf8r93tiw_iMu
 - Presentation: https://canva.link/76jxwopxkzw0q22
