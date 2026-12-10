@@ -13,6 +13,10 @@ The app encourages, attracts, and engages students so they keep using it and enj
 - Practice questions
 - Fun and interactive learning
 
+##How To Run
+-easy to use
+-if any difficulties arise check the YouTube demo video below
+
 
 ## Conclusion
 In conclusion, the Math For All app was not just a final project, but a message: Mathematics is not difficult, it just needs the right way to be explained.
@@ -26,5 +30,5 @@ We hope this app will be a first step towards a smarter and fairer educational f
 - Shereen 
 
 ## Links
-- YouTube Video: https://youtu.be/TcuPnUNP0oo?si=iQiuY2kSKPaCnynI
+- YouTube demo Video: https://youtu.be/TcuPnUNP0oo?si=iQiuY2kSKPaCnynI
 - Presentation: https://canva.link/76jxwopxkzw0q22
