@@ -14,9 +14,9 @@ The app encourages, attracts, and engages students so they keep using it and enj
 - Fun and interactive learning
 
 ## How To Run
--easy to use
+-Easy to use
 
--if any difficulties arise check the YouTube demo video below
+-If any difficulties arise check the YouTube demo video below.
 
 
 ## Conclusion
