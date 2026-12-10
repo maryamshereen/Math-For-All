@@ -2,7 +2,7 @@
 
 An educational app using Generative AI to make learning Math easier and fun for all students.
 
-## About The Project
+## About The Final Project
 Math For All is our final project that uses Generative AI to turn the fear of mathematics into fun and interaction. It delivers knowledge to every student, at any time, and in their own learning style.
 
 The app encourages, attracts, and engages students so they keep using it and enjoy learning math.
