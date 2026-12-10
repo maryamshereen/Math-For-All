@@ -26,8 +26,8 @@ By using Generative AI, we were able to turn the fear of mathematics into fun an
 We hope this app will be a first step towards a smarter and fairer educational future, where no student is left behind.
 
 ## Team Members
-- Shereen
 - Maryam
+- Shereen 
 
 ## Links
 - YouTube Video: https://youtu.be/TcuPnUNP0oo?si=iQiuY2kSKPaCnynI
