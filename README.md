@@ -13,7 +13,7 @@ The app encourages, attracts, and engages students so they keep using it and enj
 - Practice questions
 - Fun and interactive learning
 
-##How To Run
+## How To Run
 -easy to use
 -if any difficulties arise check the YouTube demo video below
 
