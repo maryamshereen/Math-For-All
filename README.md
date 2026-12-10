@@ -13,10 +13,6 @@ The app encourages, attracts, and engages students so they keep using it and enj
 - Practice questions
 - Fun and interactive learning
 
-## How to Run
-1. Clone the repo
-2. Install requirements: pip install -r requirements.txt
-3. Run the app
 
 ## Conclusion
 In conclusion, the Math For All app was not just a final project, but a message: Mathematics is not difficult, it just needs the right way to be explained.
