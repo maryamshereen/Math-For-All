@@ -8,7 +8,7 @@ Math For All is our final project that uses Generative AI to turn the fear of ma
 The app encourages, attracts, and engages students so they keep using it and enjoy learning math.
 
 ## Features
-- AI Tutor for Math
+- AI teacher assistant for Math
 - Step-by-step explanations
 - Practice questions
 - Fun and interactive learning
